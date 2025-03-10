@@ -11,7 +11,7 @@ Welcome to the ex250310_first wiki!
 * 태그1
 * 태그2
 
-```c# 
+```c
 #include <stdio.h>
 
 int main() {
