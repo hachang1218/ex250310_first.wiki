@@ -17,3 +17,13 @@ Ex) 10개는 0~9까지
 논리 연산자는 크게 3가지로 AND, OR, NOT으로 이루어져 있는게 AND는 인풋이 다 참 일떄 참, OR은 인풋이 하나라도 참이여도 참, NOT은 TRUE룰 FALSE로 FALSE를 TRUE로 바꿔줌.
 
 ***중간고사 : 메모리 그릴 줄 알아야 함.***
+
+
+데이터 수치형식
+1. 정수
+char, short, int, long
+1byte, 2byte, 4byte, 4byte
+
+2. 실수
+float, double
+4byte, 8byte
